@@ -17,7 +17,7 @@ android {
         // ---- Azure app registration settings (change here if needed) ----
         buildConfigField("String", "CLIENT_ID", "\"eb2d82b9-98d8-4385-868b-47736543fcbb\"")
         // "common" = work/school + personal accounts. For a single-tenant app use your Tenant ID.
-        buildConfigField("String", "TENANT", "\"24ab1151-3631-4dcb-8f5c-b37e12d6b3cb\"")
+        buildConfigField("String", "TENANT", "\"common\"")
         buildConfigField("String", "REDIRECT_URI", "\"folderbridge://auth\"")
         buildConfigField("String", "CLIENT_SECRET", "\"\"")
     }
